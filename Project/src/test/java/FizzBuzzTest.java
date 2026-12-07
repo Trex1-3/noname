@@ -23,4 +23,29 @@ public class FizzBuzzTest {
         assertEquals("FizzBuzz", FizzBuzz.convert(15));
     }
 
+    @Test
+    void testAnotherNormalNumber() {
+        assertEquals("7", FizzBuzz.convert(7));
+    }
+
+    @Test
+    void testAnotherMultipleOfThree() {
+        assertEquals("9", FizzBuzz.convert(9));
+    }
+
+    @Test
+    void testAnotherMultipleOfFive() {
+        assertEquals("25", FizzBuzz.convert(25));
+    }
+
+    @Test
+    void testAnotherMultipleOfBothThreeAndFive() {
+        assertEquals("30", FizzBuzz.convert(30));
+    }
+
+    @Test
+    void testNumber100() {
+        assertEquals("Buzz", FizzBuzz.convert(100));
+    }
+
 }
