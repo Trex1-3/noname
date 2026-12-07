@@ -1,5 +1,5 @@
-import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
 
 public class FizzBuzzTest {
 
@@ -30,17 +30,17 @@ public class FizzBuzzTest {
 
     @Test
     void testAnotherMultipleOfThree() {
-        assertEquals("9", FizzBuzz.convert(9));
+        assertEquals("Fizz", FizzBuzz.convert(9));
     }
 
     @Test
     void testAnotherMultipleOfFive() {
-        assertEquals("25", FizzBuzz.convert(25));
+        assertEquals("Buzz", FizzBuzz.convert(25));
     }
 
     @Test
     void testAnotherMultipleOfBothThreeAndFive() {
-        assertEquals("30", FizzBuzz.convert(30));
+        assertEquals("FizzBuzz", FizzBuzz.convert(30));
     }
 
     @Test
